@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>微信青春版</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="chat-container">
+    <div class="chat-header">微信青春版</div>
+    <div id="screen" class="chat-screen"></div>
+    <div class="chat-toolbar">
+        <input id="txt" type="text" placeholder="输入消息，按 Enter 发送" maxlength="200">
+        <button id="sendBtn" onclick="send()">发送</button>
+        <button id="clearBtn" onclick="clearAll()">清空</button>
+    </div>
+</div>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
